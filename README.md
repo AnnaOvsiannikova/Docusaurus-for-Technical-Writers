@@ -1,0 +1,22 @@
+# Docusaurus for Technical Writers
+
+This project explains Docusaurus for technical writers. You do not need web development experience.
+
+## What is Docusaurus?
+
+Docusaurus is a tool. It turns text files into a documentation website.
+
+## Who is this for?
+
+This documentation is for technical writers who want to build a documentation website.
+
+## What you will learn
+
+- What Docusaurus is
+- How to create a new site
+- How to add a page and an image
+- How to organize the sidebar
+
+## Where to find the documentation
+
+Read all topics in the [Wiki](https://github.com/AnnaOvsiannikova/Docusaurus-for-Technical-Writers/wiki).

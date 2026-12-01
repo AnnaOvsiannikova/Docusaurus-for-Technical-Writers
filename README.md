@@ -20,3 +20,9 @@ This documentation is for technical writers who want to build a documentation we
 ## Where to find the documentation
 
 Read all topics in the [Wiki](https://github.com/AnnaOvsiannikova/Docusaurus-for-Technical-Writers/wiki).
+
+## Project Materials
+
+- [Project Proposal](PROJECT-PROPOSAL.md) — project goals, audience, scope, and planned deliverables.
+- [Source Article Analysis](SOURCE-ANALYSIS.md) — review of the original Docusaurus articles.
+- [AI Use Log](AI-LOG.md) — how AI supported the work and how I reviewed its suggestions.

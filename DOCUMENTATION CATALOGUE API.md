@@ -1,19 +1,16 @@
-# Documentation Catalogue API
-
 ## Summary
 
 This is an educational API example for the Docusaurus for Technical Writers project.
-
 The API describes a catalogue of documentation records. Each record has an ID, a title, and a topic type.
-
 The API has two endpoints:
 
 - `GET /documents` — get a list of documents.
 - `GET /documents/{documentId}` — get one document by ID.
 
-This is not an official Docusaurus API. No working server is provided. All response examples are sample data, not live results.
+This is not an official Docusaurus API. All response examples are sample data, not live results.
 
 ## OpenAPI Description
+<img width="2159" height="732" alt="image" src="https://github.com/user-attachments/assets/cf8f4e5a-560c-48cf-b0ab-26ea23a2b0e9" />
 
 The full API description is shown below.
 

@@ -26,5 +26,5 @@ Read all topics in the [Wiki](https://github.com/AnnaOvsiannikova/Docusaurus-for
 - [Project Proposal](PROJECT-PROPOSAL.md) - project goals, audience, scope, and planned deliverables.
 - [Source Article Analysis](SOURCE-ANALYSIS.md) - review of the original Docusaurus articles.
 - [AI Use Log](AI-LOG.md) - how AI supported the work and how I reviewed its suggestions.
-- [Image Docusaurus for Technical Writers](https://github.com/AnnaOvsiannikova/Docusaurus-for-Technical-Writers/tree/main/Image_Docusaurus-for-Technical-Writers)
-- [Documentation Catalogue API](https://github.com/AnnaOvsiannikova/Docusaurus-for-Technical-Writers/blob/main/DOCUMENTATION%20CATALOGUE%20API.md)
+- [Image Docusaurus for Technical Writers](https://github.com/AnnaOvsiannikova/Docusaurus-for-Technical-Writers/tree/main/Image_Docusaurus-for-Technical-Writers) - screenshots and images for the documentation.
+- [Documentation Catalogue API](https://github.com/AnnaOvsiannikova/Docusaurus-for-Technical-Writers/blob/main/DOCUMENTATION%20CATALOGUE%20API.md) - an educational API example with two endpoints.
